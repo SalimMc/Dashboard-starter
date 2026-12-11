@@ -1,1 +1,34 @@
-# Dashboard-starter
+# Dashboard starter
+
+Template for your own **GitHub dashboard**: a static site, hosted for free on GitHub Pages, about any public
+repository or profile. It is built by [Dashboard-maker](https://github.com/SalimMc/Dashboard-maker); this
+repository only holds the two workflows that call it and, once configured, your `dashboard.config.json`.
+
+## Set up (5 minutes)
+
+1. Click **Use this template → Create a new repository**. Keep it **public**.
+2. In your new repository: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+3. **Actions → Build dashboard → Run workflow**. When it is done, open the address it shows
+   (`https://<you>.github.io/<repository>/`): it is the setup page.
+4. Paste the link of a repository or a profile, click **Analyze**, check the sections, then click
+   **Create the file on GitHub** and **Commit changes**.
+
+That commit builds your dashboard (2 to 5 minutes). It then rebuilds every 2 hours by itself.
+
+## What is in here
+
+| File | Role |
+|---|---|
+| `.github/workflows/dashboard.yml` | builds the dashboard with the engine and deploys it to Pages |
+| `.github/workflows/refresh.yml` | rebuilds it every 2 hours |
+| `dashboard.config.json` | what to show; created by the setup page (it does not exist until then) |
+
+You never need to update anything: the workflows use `@v1`, which always points to the latest v1 release
+of the engine.
+
+## Change the configuration
+
+Click **Reconfigure** on your dashboard, or edit `dashboard.config.json` on GitHub.
+Reference: [configuration](https://github.com/SalimMc/Dashboard-maker/blob/main/docs/configuration.md) ·
+[sections](https://github.com/SalimMc/Dashboard-maker/blob/main/docs/sections.md) ·
+[troubleshooting](https://github.com/SalimMc/Dashboard-maker/blob/main/docs/getting-started.md#troubleshooting).
