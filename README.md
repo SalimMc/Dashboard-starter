@@ -14,6 +14,7 @@ repository only holds the two workflows that call it and, once configured, your 
    **Save on GitHub** and **Commit changes**.
 
 That commit builds your dashboard (2 to 5 minutes). It then rebuilds every 2 hours by itself.
+The first build also puts a banner with the link of the site at the top of this README.
 
 ## What is in here
 
