@@ -29,7 +29,7 @@ of the engine.
 
 ## Change the configuration
 
-Click **Reconfigure** at the top right of your dashboard: the setup page opens with your current choices. Change
+Open the settings (the gear at the top right of your dashboard) and click **Reconfigure**: the setup page opens with your current choices. Change
 what you want (sections, repositories, title, weeks or months…), click **Save on GitHub**, then **Commit changes**:
 the file is already filled in, nothing to copy.
 Reference: [configuration](https://github.com/SalimMc/Dashboard-maker/blob/main/docs/configuration.md) ·
