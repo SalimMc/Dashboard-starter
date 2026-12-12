@@ -21,7 +21,7 @@ That commit builds your dashboard (2 to 5 minutes). It then rebuilds every 2 hou
 |---|---|
 | `.github/workflows/dashboard.yml` | builds the dashboard with the engine and deploys it to Pages |
 | `.github/workflows/refresh.yml` | rebuilds it every 2 hours |
-| `dashboard.config.json` | what to show; created by the setup page (it does not exist until then) |
+| `dashboard-configs/` | what to show: one file per saved configuration, the newest is used; created by the setup page |
 | `data` branch | created by the builds: `history.json`, one snapshot per day for the Trends tab |
 
 You never need to update anything: the workflows use `@v1`, which always points to the latest v1 release
@@ -29,7 +29,9 @@ of the engine.
 
 ## Change the configuration
 
-Click **Reconfigure** on your dashboard, or edit `dashboard.config.json` on GitHub.
+Click **Reconfigure** at the top right of your dashboard: the setup page opens with your current choices. Change
+what you want (sections, repositories, title…), click **Save the changes on GitHub**, then **Commit changes**:
+the file is already filled in, nothing to copy.
 Reference: [configuration](https://github.com/SalimMc/Dashboard-maker/blob/main/docs/configuration.md) ·
 [sections](https://github.com/SalimMc/Dashboard-maker/blob/main/docs/sections.md) ·
 [troubleshooting](https://github.com/SalimMc/Dashboard-maker/blob/main/docs/getting-started.md#troubleshooting).
