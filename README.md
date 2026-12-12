@@ -22,7 +22,7 @@ That commit builds your dashboard (2 to 5 minutes). It then rebuilds every 2 hou
 | `.github/workflows/dashboard.yml` | builds the dashboard with the engine and deploys it to Pages |
 | `.github/workflows/refresh.yml` | rebuilds it every 2 hours |
 | `dashboard-configs/` | what to show: one file per saved configuration, the newest is used; created by the setup page |
-| `data` branch | created by the builds: `history.json`, one snapshot per day for the Trends tab |
+| `data` branch | created by the builds: `history.json`, one snapshot per day for the Trends tab, and the achievements |
 
 You never need to update anything: the workflows use `@v1`, which always points to the latest v1 release
 of the engine.
