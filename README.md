@@ -2,7 +2,7 @@
 
 Template for your own **GitHub dashboard**: a static site, hosted for free on GitHub Pages, about any public
 repository, profile or group of repositories (several repositories, or a whole organization). It is built by [Dashboard-maker](https://github.com/SalimMc/Dashboard-maker); this
-repository only holds the two workflows that call it and, once configured, your `dashboard.config.json`.
+repository only holds the two workflows that call it and, once configured, your configuration (`dashboard-configs/`).
 
 ## Set up (5 minutes)
 
@@ -10,8 +10,8 @@ repository only holds the two workflows that call it and, once configured, your 
 2. In your new repository: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 3. **Actions → Build dashboard → Run workflow**. When it is done, open the address it shows
    (`https://<you>.github.io/<repository>/`): it is the setup page.
-4. Paste the link of a repository, a profile or organization, or several repository links, click **Analyze**, check the sections, then click
-   **Create the file on GitHub** and **Commit changes**.
+4. Paste the link of a repository, a profile or organization, or several repository links, click **Analyze**, choose what to show, then click
+   **Save on GitHub** and **Commit changes**.
 
 That commit builds your dashboard (2 to 5 minutes). It then rebuilds every 2 hours by itself.
 
@@ -30,7 +30,7 @@ of the engine.
 ## Change the configuration
 
 Click **Reconfigure** at the top right of your dashboard: the setup page opens with your current choices. Change
-what you want (sections, repositories, title…), click **Save the changes on GitHub**, then **Commit changes**:
+what you want (sections, repositories, title, weeks or months…), click **Save on GitHub**, then **Commit changes**:
 the file is already filled in, nothing to copy.
 Reference: [configuration](https://github.com/SalimMc/Dashboard-maker/blob/main/docs/configuration.md) ·
 [sections](https://github.com/SalimMc/Dashboard-maker/blob/main/docs/sections.md) ·
